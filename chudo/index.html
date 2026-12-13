@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ты чудо</title>
+<meta name="claude:search" content="Шуточная открытка-комплимент на русском. Сначала крупно появляется надпись «ты чудо», затем вылетает картинка бутылочки клубничного напитка с подписью «да-да, это ты». По кнопке играет весёлая песенка про Ульяну, слова подсвечиваются как в караоке. Красный фон, белые буквы, картинка как наклейка.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#e1232d,#a3121b);--ink:#fff;--deep:light-dark(#9e0f18,#5e070d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;min-height:100vh;min-height:100dvh;background:var(--bg);background-image:radial-gradient(circle at 50% 38%,rgba(255,255,255,.18),transparent 60%);color:var(--ink);font:500 17px/1.35 Rubik,system-ui,sans-serif;overflow-x:clip;display:grid;place-items:center;text-align:center}
+main{display:grid;justify-items:center;gap:clamp(8px,2.4vh,20px);padding:16px}
+h1{margin:0;font-weight:900;font-size:clamp(56px,17vw,120px);line-height:1;letter-spacing:-.02em;text-shadow:0 6px 0 var(--deep);transform:translateY(var(--dy,0));animation:pop .7s cubic-bezier(.2,1.6,.4,1) both,shrink .6s ease 1.6s forwards}
+.cap{margin:0;font-weight:900;font-size:clamp(26px,7vw,44px);line-height:1.05;opacity:0;animation:fade .4s ease 2.5s forwards}
+.card{background:#fff;border-radius:28px;padding:clamp(10px,2vw,18px);box-shadow:0 16px 0 var(--deep),0 30px 60px rgba(0,0,0,.25);opacity:0;animation:fly 1s cubic-bezier(.2,1.25,.4,1) 1.9s forwards}
+.card img{display:block;width:min(70vw,360px,34vh*1.22);height:auto}
+.bar{display:flex;align-items:center;gap:12px;width:min(92vw,520px);margin-top:12px;padding:7px;border-radius:999px;background:rgba(0,0,0,.2);opacity:0;animation:fade .4s ease 3.2s forwards}
+.bar button{flex:none;display:grid;place-items:center;width:52px;height:52px;border-radius:50%;border:0;cursor:pointer;padding:0}
+.bar button:focus-visible{outline:3px solid #fff;outline-offset:3px}
+#play{background:#fff;color:var(--bg);animation:pulse 1.6s ease 3.6s infinite}
+#play.on{animation:none}
+#again{background:transparent;color:#fff;width:44px;height:44px}
+#again:hover{background:rgba(255,255,255,.15)}
+svg{width:26px;height:26px;fill:currentColor}
+.lyr{flex:1;text-align:start;min-height:46px;display:grid;align-content:center}
+.cur{--p:100%;font-weight:900;font-size:clamp(15px,4.2vw,19px);line-height:1.2;background:linear-gradient(90deg,#fff var(--p),rgba(255,255,255,.45) 0);-webkit-background-clip:text;background-clip:text;color:transparent}
+.nxt{font-size:14px;opacity:.75;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@keyframes pop{from{transform:translateY(var(--dy,0)) scale(.2) rotate(-8deg);opacity:0}to{transform:translateY(var(--dy,0));opacity:1}}
+@keyframes shrink{to{transform:scale(.62)}}
+@keyframes fade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@keyframes fly{0%{opacity:1;transform:translateY(110vh) rotate(-540deg) scale(.2)}70%{transform:translateY(-14px) rotate(6deg) scale(1.06)}100%{opacity:1;transform:rotate(-3deg)}}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(255,255,255,.6)}60%{box-shadow:0 0 0 14px rgba(255,255,255,0)}}
+@media(prefers-reduced-motion:reduce){h1,.cap,.bar{animation-duration:.01s}h1{animation:none}.card{animation:fade .01s 1.6s forwards}#play{animation:none}}
+</style>
+</head>
+<body>
+<main>
+<h1>ты чудо</h1>
+<p class="cap">да-да, это ты</p>
+<div class="card"><img src="data:image/jpeg;base64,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" alt="Бутылочка «Чудо», клубника и земляника" width="180" height="148"></div>
+<div class="bar">
+  <button id="play" type="button" aria-label="Включить песню"><svg viewBox="0 0 24 24"><path id="ico" d="M8 5v14l11-7z"/></svg></button>
+  <div class="lyr" aria-live="polite"><div class="cur" id="cur">песня про Ульяну</div><div class="nxt" id="nxt">нажми, чтобы включить</div></div>
+  <button id="again" type="button" aria-label="Показать заново"><svg viewBox="0 0 24 24"><path d="M12 5V1L7 6l5 5V7a6 6 0 1 1-6 6H4a8 8 0 1 0 8-8z"/></svg></button>
+</div>
+</main>
+<script>
+{
+  const $=s=>document.querySelector(s);
+  const m=$('main'),h=$('h1'),cur=$('#cur'),nxt=$('#nxt'),pl=$('#play'),ico=$('#ico');
+  const center=()=>{h.style.setProperty('--dy','0px');const r=h.getBoundingClientRect();h.style.setProperty('--dy',(innerHeight/2-r.top-r.height/2)+'px')};
+  center();
+  $('#again').addEventListener('click',()=>{
+    const els=m.querySelectorAll('h1,.cap,.card,.bar');
+    els.forEach(e=>{e.style.animation='none'});
+    void m.offsetWidth;center();
+    els.forEach(e=>{e.style.animation=''});
+  });
+
+  const chorus=['Ульяна, Ульяна,','ты чудо без обмана!','Улыбнёшься утром рано —','день светлей, Ульяна!'];
+  const L=['Кто смеётся звонче всех,','у кого волшебный смех,','кто как ягодка с поляны?','Это наша Ульяна!',...chorus,
+    'Если грустно, если дождь,','ты улыбкой всё спасёшь,','расцветают все тюльпаны —','это всё Ульяна!',...chorus,'Уль-я-на!'];
+
+  const B=.5,BAR=2,INTRO=2,BARS=INTRO+32+1,END=BARS*BAR;
+  const VA=[[76,1],[76,1],[79,1],[76,1],[74,1],[74,1],[71,1],[67,1],[72,1],[72,1],[76,1],[72,1],[69,1],[72,1],[74,2]];
+  const VB=[[76,1],[76,1],[79,1],[81,1],[79,1],[77,1],[76,1],[74,1],[72,1],[74,1],[76,1],[72,1],[77,1],[76,1],[74,2]];
+  const CA=[[79,1.5],[76,.5],[79,2],[79,1.5],[74,.5],[79,2],[81,1],[79,1],[76,1],[72,1],[74,1],[76,1],[77,2]];
+  const CB=[[76,1],[76,1],[79,1],[76,1],[74,1],[74,1],[71,1],[67,1],[72,1],[76,1],[79,2],[77,1],[76,1],[74,1],[72,1]];
+  const mel=[VA,VB,CA,CB,VA,VB,CA,CB].flat();
+  const prog=[[48,[60,64,67]],[43,[59,62,67]],[45,[57,60,64]],[41,[57,60,65]]];
+
+  const ev=[];
+  for(let b=0;b<BARS;b++){
+    const t=b*BAR,last=b===BARS-1,[r,tri]=last?prog[0]:prog[b<INTRO?b:(b-INTRO)%4];
+    ev.push([t,'kick']);
+    if(last){ev.push([t,'pad',tri,BAR*1.5],[t,'bass',r,BAR],[t,'crash']);continue}
+    ev.push([t+B,'snare'],[t+2*B,'kick'],[t+2.5*B,'kick'],[t+3*B,'snare']);
+    for(let i=0;i<8;i++)ev.push([t+i*B/2,'hat'],[t+i*B/2,'bass',r+(i%4==2?12:0),B*.45]);
+    for(let i=0;i<4;i++)ev.push([t+(i+.5)*B,'stab',tri]);
+  }
+  let tm=INTRO*BAR;
+  for(const [n,d] of mel){ev.push([tm,'lead',n,d*B]);tm+=d*B}
+  ev.push([tm,'lead',72,BAR*1.2]);
+  ev.sort((a,b)=>a[0]-b[0]);
+
+  let ctx=null,master,noiseBuf,t0=0,idx=0,timer,raf;
+  const f=n=>440*2**((n-69)/12);
+  function tone(t,type,freq,dur,vol,cut){
+    const o=ctx.createOscillator(),g=ctx.createGain();
+    o.type=type;o.frequency.value=freq;
+    let src=o;
+    if(cut){const fl=ctx.createBiquadFilter();fl.frequency.value=cut;o.connect(fl);src=fl}
+    src.connect(g);g.connect(master);
+    g.gain.setValueAtTime(0,t);
+    g.gain.linearRampToValueAtTime(vol,t+.01);
+    g.gain.linearRampToValueAtTime(vol*.7,t+Math.max(.02,dur*.6));
+    g.gain.linearRampToValueAtTime(0,t+dur+.05);
+    o.start(t);o.stop(t+dur+.08);
+  }
+  function noise(t,hp,vol,dur){
+    const s=ctx.createBufferSource(),fl=ctx.createBiquadFilter(),g=ctx.createGain();
+    s.buffer=noiseBuf;fl.type='highpass';fl.frequency.value=hp;
+    s.connect(fl);fl.connect(g);g.connect(master);
+    g.gain.setValueAtTime(vol,t);g.gain.exponentialRampToValueAtTime(.001,t+dur);
+    s.start(t,Math.random()*.4);s.stop(t+dur+.02);
+  }
+  const S={
+    kick(t){const o=ctx.createOscillator(),g=ctx.createGain();o.frequency.setValueAtTime(150,t);o.frequency.exponentialRampToValueAtTime(45,t+.12);
+      o.connect(g);g.connect(master);g.gain.setValueAtTime(.9,t);g.gain.exponentialRampToValueAtTime(.001,t+.32);o.start(t);o.stop(t+.35)},
+    snare(t){noise(t,1500,.35,.16);tone(t,'triangle',185,.05,.25)},
+    hat(t){noise(t,7000,.08,.04)},
+    crash(t){noise(t,4000,.25,1.6)},
+    bass(t,n,d){tone(t,'sawtooth',f(n),d,.14,700)},
+    stab(t,tri){tri.forEach(n=>tone(t,'triangle',f(n),B*.35,.06))},
+    pad(t,tri,d){tri.forEach(n=>tone(t,'triangle',f(n),d,.07))},
+    lead(t,n,d){tone(t,'square',f(n),d*.92,.11,2600)}
+  };
+
+  function tick(){
+    const now=ctx.currentTime-t0;
+    while(idx<ev.length&&ev[idx][0]<now+1.2){const [t,k,...a]=ev[idx++];S[k](t0+t,...a)}
+  }
+  function show(c,n,p){
+    if(cur.textContent!==c)cur.textContent=c;
+    if(nxt.textContent!==n)nxt.textContent=n;
+    cur.style.setProperty('--p',(Math.min(1,Math.max(0,p))*100).toFixed(1)+'%');
+  }
+  function frame(){
+    if(!ctx)return;
+    const el=ctx.currentTime-t0,s=INTRO*BAR;
+    if(el>=END+.8){stop();return}
+    if(el<s)show('♪ ♪ ♪',L[0],1);
+    else{const k=Math.min(L.length-1,Math.floor((el-s)/4));show(L[k],L[k+1]||'',(el-s-k*4)/(k===L.length-1?2:4))}
+    raf=requestAnimationFrame(frame);
+  }
+  function setIcon(on){
+    ico.setAttribute('d',on?'M6 5h4v14H6zM14 5h4v14h-4z':'M8 5v14l11-7z');
+    pl.setAttribute('aria-label',on?'Пауза':'Включить песню');
+    pl.classList.toggle('on',on);
+  }
+  function stop(){
+    clearInterval(timer);cancelAnimationFrame(raf);
+    if(ctx){ctx.close().catch(()=>{});ctx=null}
+    setIcon(false);show('песня про Ульяну','нажми, чтобы ещё раз',1);
+  }
+  function start(){
+    try{ctx=new (window.AudioContext||window.webkitAudioContext)()}catch(e){show('звук не включился','',1);return}
+    master=ctx.createGain();master.gain.value=.7;
+    const comp=ctx.createDynamicsCompressor();master.connect(comp);comp.connect(ctx.destination);
+    noiseBuf=ctx.createBuffer(1,ctx.sampleRate,ctx.sampleRate);
+    const d=noiseBuf.getChannelData(0);for(let i=0;i<d.length;i++)d[i]=Math.random()*2-1;
+    if(ctx.resume)ctx.resume().catch(()=>{});
+    t0=ctx.currentTime+.15;idx=0;
+    tick();timer=setInterval(tick,120);
+    setIcon(true);frame();
+  }
+  pl.addEventListener('click',()=>{
+    if(!ctx){start();return}
+    if(ctx.state==='running'){ctx.suspend().catch(()=>{});setIcon(false)}
+    else{ctx.resume().catch(()=>{});setIcon(true)}
+  });
+}
+</script>
+</body>
+</html>
